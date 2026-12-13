@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UI Kit - Rescate Animal</title>
+
+    <!-- Conexion con la hoja de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header class="encabezado">
+        <h1>Rescate Animal</h1>
+        <p>Biblioteca de componentes visuales UI Kit</p>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        
+<!-- SECCION DE BOTONES -->
+<section class="seccion-componentes">
+
+    <h2>Botones</h2>
+
+    <p>Ejemplos de botones reutilizables:</p>
+
+    <button class="btn btn-primario">
+        Guardar
+    </button>
+
+    <button class="btn btn-secundario">
+        Consultar
+    </button>
+
+    <button class="btn btn-peligro">
+        Eliminar
+    </button>
+
+</section>
+
+<!-- SECCION DE FORMULARIOS -->
+<section class="seccion-componentes">
+
+    <h2>Formularios</h2>
+
+    <p>Ejemplo de formulario para registrar un animal rescatado:</p>
+
+    <form>
+
+        <!-- CAMPO DE TEXTO -->
+        <div class="form-group">
+
+            <label class="form-label" for="nombre">
+                Nombre del animal:
+            </label>
+
+            <input
+                class="form-control"
+                type="text"
+                id="nombre"
+                placeholder="Ingrese el nombre del animal"
+            >
+
+        </div>
+
+        <!-- LISTA DESPLEGABLE -->
+        <div class="form-group">
+
+            <label class="form-label" for="urgencia">
+                Nivel de urgencia:
+            </label>
+
+            <select class="form-control" id="urgencia">
+
+                <option value="">Seleccione una opción</option>
+                <option value="alta">Alta</option>
+                <option value="media">Media</option>
+                <option value="baja">Baja</option>
+
+            </select>
+
+        </div>
+
+    </form>
+
+</section>
+
+<!-- SECCION DE TARJETAS -->
+<section class="seccion-componentes">
+
+    <h2>Tarjetas de animales</h2>
+
+    <p>Información de animales rescatados y disponibles para adopción:</p>
+
+    <div class="contenedor-tarjetas">
+
+        <!-- PRIMER ANIMAL -->
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600"
+                alt="Perro de color dorado"
+                class="card-img"
+            >
+
+            <div class="card-body">
+
+                <h3 class="card-title">Max</h3>
+
+                <p class="card-text">
+                    Edad: 2 años.
+                    Es un perro cariñoso que busca una familia
+                    responsable que le brinde un hogar.
+                </p>
+
+                <span class="badge badge-baja">
+                    En adopción
+                </span>
+
+                <br><br>
+
+                <button class="btn btn-primario">
+                    Consultar información
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- SEGUNDO ANIMAL -->
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600"
+                alt="Gato doméstico"
+                class="card-img"
+            >
+
+            <div class="card-body">
+
+                <h3 class="card-title">Luna</h3>
+
+                <p class="card-text">
+                    Edad: 1 año.
+                    Es una gatita tranquila que necesita
+                    una familia que le brinde cariño y protección.
+                </p>
+
+                <span class="badge badge-media">
+                    En recuperación
+                </span>
+
+                <br><br>
+
+                <button class="btn btn-primario">
+                    Consultar información
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SECCION DE ALERTAS Y NIVELES DE URGENCIA -->
+<section class="seccion-componentes">
+
+    <h2>Niveles de urgencia</h2>
+
+    <p>Etiquetas para identificar la prioridad de atención de los animales:</p>
+
+    <span class="badge badge-alta">
+        Urgencia alta
+    </span>
+
+    <span class="badge badge-media">
+        Urgencia media
+    </span>
+
+    <span class="badge badge-baja">
+        Urgencia baja
+    </span>
+
+</section>
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <p>UI Kit - Sistema de Control de Rescates y Adopciones Animales</p>
+    </footer>
+
+</body>
+</html>

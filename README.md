@@ -20,6 +20,6 @@ Su proposito es diseñar elementos visuales reutilizables que permitan establece
 # Estructura del proyecto
 - index.html
 - style.css
--README.md
+- README.md
 # Realizado por:
 Mendoza Chere Cindy Veronica
